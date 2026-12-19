@@ -6,6 +6,7 @@
 - 💼 Full Stack Developer with **2.5+ years of experience building live web applications**
 - 🚀 Built **ProServe, an AI-enabled service booking and management platform**
 - 🧠 Interested in **booking flows, payments, and multi-tenant SaaS products**
+- ⚙️ Building **AI workflow automation with n8n and Google Gemini**
 - 🌱 Currently exploring **Three.js, React Three Fiber and GSAP**
 - 💬 Ask me about **React, Next.js, Node.js, TypeScript, MongoDB, PostgreSQL**
 - 📍 Based in **Dubai, UAE** and available to join immediately
@@ -21,6 +22,11 @@
   AI-enabled service booking and management platform with **automated tests and CI**
 - **[3D Product Viewer](https://github.com/aleeshyakrishna/3d-product-viewer)** ([live demo](https://3d-product-viewer-one.vercel.app))<br/>
   Interactive product viewer built with **React Three Fiber, drei and GSAP**
+- **Invoice Extraction & Approval Automation** (n8n + Google Gemini)<br/>
+  Supplier invoices arrive as a PDF upload or by Gmail; Gemini extracts the fields as structured JSON, the workflow
+  checks for a missing TRN or VAT, totals that don't add up and duplicate invoice numbers, then a person approves or
+  rejects by form or email. Results are logged to an n8n data table and Google Sheets, failed runs are caught by
+  an error-handler workflow, and a scheduled workflow writes a weekly AI summary of the numbers.
 
 ---
 
@@ -49,6 +55,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="40" width="40" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" height="40" width="40" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" height="40" width="40" />
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" height="40" width="40" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" height="40" width="40" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" height="40" width="40" />
 </p>
