@@ -22,7 +22,7 @@
   AI-enabled service booking and management platform with **automated tests and CI**
 - **[3D Product Viewer](https://github.com/aleeshyakrishna/3d-product-viewer)** ([live demo](https://3d-product-viewer-one.vercel.app))<br/>
   Interactive product viewer built with **React Three Fiber, drei and GSAP**
-- **Invoice Extraction & Approval Automation** (n8n + Google Gemini)<br/>
+- **[Invoice Extraction & Approval Automation](https://github.com/aleeshyakrishna/n8n-invoice-automation)** (n8n + Google Gemini)<br/>
   Supplier invoices arrive as a PDF upload or by Gmail; Gemini extracts the fields as structured JSON, the workflow
   checks for a missing TRN or VAT, totals that don't add up and duplicate invoice numbers, then a person approves or
   rejects by form or email. Results are logged to an n8n data table and Google Sheets, failed runs are caught by
